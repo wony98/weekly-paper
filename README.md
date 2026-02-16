@@ -1,3 +1,19 @@
+# 안녕하세요! 👋
+   
+   AI를 공부하는 비전공자입니다.
+   
+   ## 🌱 현재 공부 중
+   - Python
+   - 데이터 분석
+   - 머신러닝
+   
+   ## 📝 블로그
+   [네이버 블로그](https://blog.naver.com/pixx_v)
+   
+   ## 📫 연락처
+   이메일주소pagestone98@gmail.com
+
+
 # weekly-paper
 위클리 페이퍼 학습 기록
 # 📚 위클리 페이퍼
